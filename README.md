@@ -1,6 +1,6 @@
 # Experimental Models
 
-This repository contains state-of-the-art time-series transformer models.
+This repository contains state-of-the-art time-series transformer model architectures built from scratch.
 
 
 1.  **Multivariate:** Multi-variable systems that capture interdependencies.
