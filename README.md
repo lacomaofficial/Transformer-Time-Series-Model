@@ -8,9 +8,7 @@ A collection of organized transformer architectures and experimental notebooks f
 
 ### 📂`models/` — Core Architectures
 Clean, educational implementations of two distinct forecasting approaches:
-*   **Univariate Model (UVR):** Patch-based processing, RevIN normalization, and probabilistic quantile outputs.
-*   **Multivariate Model (MVR):** MuP-scaled transformer with Grouped Query Attention (GQA) and temporal/variate layers.
-
+*   **Multivariate Time Series Regressor** 
 
 ### 📂`notebooks/` — Experimental Research
 Exploratory notebooks testing various deep learning and novel LLM applications:
