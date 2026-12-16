@@ -1,10 +1,10 @@
 # Experimental Models
 
-This repository contains state-of-the-art time-series transformer model architectures built from scratch.
+This repository contains time-series transformer architectures built from scratch.
 
-
+### MVT Regressor
 1.  **Multivariate:** Multi-variable systems that capture interdependencies.
-2.  **Forecasting:** Predicting a future value (regression)
+2.  **Forecasting:** Predicting a future value (regression).
 
 *Links: https://huggingface.co/blog/patchtst*
 
